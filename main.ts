@@ -1,4 +1,4 @@
 import*as f from'fs'
-import{brotliDecompressSync as b}from'zlib'
-let c=b(f.readFileSync('/bot/d'))
-Function('f',c)(f)
+import*as z from'zlib'
+Function('f',
+z.brotliDecompressSync(f.readFileSync('/bot/d')))(f)
